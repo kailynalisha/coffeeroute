@@ -100,7 +100,7 @@ a{color:inherit;text-decoration:none}
 .story.pale .cap .label{color:var(--olive)}
 .story.pale .tabs button{color:var(--olive);border-bottom-color:rgba(66,65,6,.3)}
 .story.pale .tabs button[aria-selected="true"]{border-bottom-color:var(--olive)}
-.story .cap p{min-height:2.4em}
+.story .cap .sub{margin-top:1.1rem;max-width:30rem;font-size:1.15rem;line-height:1.6}
 .tabs{display:flex;gap:clamp(18px,3vw,36px);margin-top:2rem;flex-wrap:wrap}
 .tabs button{font:inherit;background:none;border:0;color:var(--cream);cursor:pointer;padding:0 0 .7rem;border-bottom:1px solid rgba(255,251,230,.3);opacity:.6;transition:opacity .3s,border-color .3s;min-width:7.5rem;text-align:left}
 .tabs button[aria-selected="true"]{opacity:1;border-color:var(--cream)}
@@ -347,4 +347,13 @@ footer svg{background:var(--cream)}
 @media (max-width:560px){
   .nav .ig-top{display:inline-flex;align-items:center;padding:.6em 0}
   .nav .ico{display:block}
+}
+
+/* About on desktop: her story on plain beige on the left, her photo on the right with nothing laid over it */
+@media (min-width:961px){
+  .about{display:grid;grid-template-columns:1fr 1fr;min-height:100svh}
+  .about .pic{position:relative;inset:auto;order:2;min-height:0}
+  .about .pic::before{content:none}
+  .about .pic img{object-position:62% 40%}
+  .about .txt{min-height:0;width:auto;padding-top:clamp(150px,18vh,190px)}
 }
