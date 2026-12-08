@@ -385,4 +385,8 @@ footer svg{background:var(--cream)}
 /* Safari fills the strip under its address bar with the page's background color. It is beige,
    and switches to the footer green once the footer reaches the bottom of the screen (see script). */
 html{background:var(--beige)}
-html.at-footer{background:var(--green)}
+html.at-footer,html.at-footer body{background:var(--green)}
+/* Newer iPhone Safari copies the color of a bar fixed to the bottom edge into the strip under its address bar.
+   This thin bar is shown only at the footer, where it blends into the green. */
+.edge-tint{display:none;position:fixed;left:0;right:0;bottom:0;height:8px;background:var(--green);z-index:1;pointer-events:none}
+html.at-footer .edge-tint{display:block}
