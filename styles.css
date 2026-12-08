@@ -366,7 +366,7 @@ footer svg{background:var(--cream)}
    the extra strip of hills sits under the bar, and the logo and tagline are placed against the visible part. */
 @media (max-width:960px) and (pointer:coarse){
   .hero{height:calc(100svh + 110px)}
-  .hero .logo-wrap{top:calc((100svh * .37))}
+  .hero .logo-wrap{top:calc(100svh * .43)}   /* centered in the space between the top menu and the hills */
   .hero .what{bottom:calc(6svh + 110px)}
   .ridges svg{height:calc(38% + 60px)}
 }
