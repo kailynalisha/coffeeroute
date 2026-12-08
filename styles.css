@@ -363,9 +363,12 @@ footer .mail{font-size:1.1rem}
 footer .mail a{border-bottom:1px solid currentColor;padding:.5em 0 .1em;user-select:all}
 @media (max-width:560px){ .nav .r{gap:8px} .nav .ig-top{min-width:40px;min-height:44px;justify-content:center} }
 
-/* iPhone Safari: the address bar floats over the page, so the first screen fills the full screen height
-   (hills run underneath the bar), while the tagline stays above the bar where it can be read */
-@supports (height:100lvh){
-  .hero{height:100lvh}
-  .hero .what{bottom:calc(6svh + (100lvh - 100svh))}
+/* Phones: Safari's floating address bar covers the bottom of the screen, and on newer iPhones the page
+   can't size itself to reach under it. So the first screen is made 110px taller than the visible area:
+   the extra strip of hills sits under the bar, and the logo and tagline are placed against the visible part. */
+@media (max-width:960px) and (pointer:coarse){
+  .hero{height:calc(100svh + 110px)}
+  .hero .logo-wrap{top:calc((100svh * .37))}
+  .hero .what{bottom:calc(6svh + 110px)}
+  .ridges svg{height:calc(38% + 60px)}
 }
