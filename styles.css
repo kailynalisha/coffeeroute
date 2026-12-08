@@ -286,7 +286,8 @@ body{background:var(--beige)}
 .alt.light{background:rgba(255,250,230,.92)}
 
 /* first screen */
-.hero{color:var(--olive);background:radial-gradient(120% 80% at 50% 0%,#FFFDF2 0%,var(--beige) 55%,#F1EBD2 100%)}
+/* the top edge is exactly the page beige, so it blends into the phone's status bar; the soft glow sits behind the logo instead */
+.hero{color:var(--olive);background:radial-gradient(70% 36% at 50% 40%,rgba(255,253,242,.9) 0%,rgba(255,253,242,0) 100%),linear-gradient(180deg,var(--beige) 0%,var(--beige) 45%,#F1EBD2 100%)}
 .hero .what{color:var(--olive)}
 
 /* about */
