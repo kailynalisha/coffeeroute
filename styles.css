@@ -362,3 +362,10 @@ footer svg{background:var(--cream)}
 footer .mail{font-size:1.1rem}
 footer .mail a{border-bottom:1px solid currentColor;padding:.5em 0 .1em;user-select:all}
 @media (max-width:560px){ .nav .r{gap:8px} .nav .ig-top{min-width:40px;min-height:44px;justify-content:center} }
+
+/* iPhone Safari: the address bar floats over the page, so the first screen fills the full screen height
+   (hills run underneath the bar), while the tagline stays above the bar where it can be read */
+@supports (height:100lvh){
+  .hero{height:100lvh}
+  .hero .what{bottom:calc(6svh + (100lvh - 100svh))}
+}
