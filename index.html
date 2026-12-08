@@ -21,7 +21,7 @@
 <header class="nav" id="nav">
   <div class="l"><a class="label" href="#about">About</a><a class="label" href="#menu">Menu</a><a class="label" href="#find">Find<span class="wide"> the Jeep</span></a></div>
   <a class="mark" href="#top" aria-label="Coffee Route, back to top"><img class="c" src="assets/logo-jeep-cream.png" alt=""><img class="o" src="assets/logo-jeep-green.png" alt=""></a>
-  <div class="r"><a class="label ig-top" href="https://www.instagram.com/coffeerouteclt/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg><span class="wide">Instagram</span></a><a class="label cta" href="book.html">Book<span class="wide"> the Jeep</span></a></div>
+  <div class="r"><a class="label ig-top mail-top" href="mailto:coffeeroute0@gmail.com" aria-label="Email coffeeroute0@gmail.com"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M4 7.5l8 6 8-6"/></svg><span class="wide">Email</span></a><a class="label ig-top" href="https://www.instagram.com/coffeerouteclt/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg><span class="wide">Instagram</span></a><a class="label cta" href="book.html">Book<span class="wide"> the Jeep</span></a></div>
 </header>
 
 <!-- Altitude reading: falls from the peak to Charlotte as you scroll -->
@@ -51,14 +51,14 @@
 </section>
 
 <!-- ABOUT -->
-<!-- TODO: replace the placeholder text (class "todo") with her real story. -->
 <section class="events about" id="about" data-tone="light">
   <div class="pic grain"><img src="assets/photo-owner.jpg" alt="Gabriela, the owner of Coffee Route, leaning on the back of the coffee Jeep, with the espresso bar behind her" loading="lazy"></div>
   <div class="txt">
-    <p class="line">Meet Gabriela, the person behind the Jeep.</p>
-    <p class="todo">[Placeholder. First paragraph: who she is and where she is from. Two or three sentences fit well here, for example her connection to Colombia and what coffee meant in her family.]</p>
-    <p class="todo">[Placeholder. Second paragraph: why she started Coffee Route and why a Jeep. What she wants people in Charlotte to feel when they taste her coffee.]</p>
-    <p class="todo">[Placeholder. One closing line, such as where to find her or an invitation to say hi.]</p>
+    <p class="line">A little dream on wheels.</p>
+    <p>Hi! I’m Gabriela, the founder of Coffee Route, a mobile café built into the back of a 1992 Jeep Sahara in Charlotte, NC.</p>
+    <p>Born from a love for coffee, my Colombian roots, and the unconditional support of my family, Coffee Route brings together over three years of experience and a passion for creating meaningful connections through coffee.</p>
+    <p>We serve specialty Colombian coffee, matcha, refreshing lemonades, and homemade syrups, always prioritizing quality and experience.</p>
+    <p>It has been a beautiful journey, made possible by the incredible support of our community. We’re excited to keep sharing our passion, one cup and one stop at a time.</p>
   </div>
 </section>
 
@@ -120,7 +120,7 @@
     <p class="line">Bring the Jeep to your wedding, office or market.</p>
     <a class="go label" href="book.html">Book the Jeep</a>
     <p class="alt-contact">Prefer to chat? <!-- Opens a direct message to Coffee Route in Instagram. Instagram ignores pre-typed text from links. -->
-    <a href="https://ig.me/m/coffeerouteclt" target="_blank" rel="noopener">Message us on Instagram</a>.</p>
+    <a href="https://ig.me/m/coffeerouteclt" target="_blank" rel="noopener">Message us on Instagram</a> or email <a href="mailto:coffeeroute0@gmail.com">coffeeroute0@gmail.com</a>.</p>
   </div>
 </section>
 
@@ -143,6 +143,7 @@
       <a class="label" href="book.html">Book the Jeep</a>
       <a class="label" href="https://www.instagram.com/coffeerouteclt/" target="_blank" rel="noopener">Instagram</a>
     </nav>
+    <p class="mail"><a href="mailto:coffeeroute0@gmail.com">coffeeroute0@gmail.com</a></p>
     <p class="label">© <span id="yr"></span> Coffee Route · Charlotte, NC</p>
   </div>
 </footer>
@@ -175,7 +176,7 @@
     nav.classList.toggle('light', toneAt(34));
     altEl.classList.toggle('light', toneAt(innerHeight - 28));
     // On phones the altitude chip steps aside wherever it would sit on top of text
-    const overText = [...document.querySelectorAll('.story .cap .sub, .about .txt > *, .menu, #events .txt, footer .in')].some(el => { const r = el.getBoundingClientRect(); return r.top < innerHeight - 8 && r.bottom > innerHeight - 60; });
+    const overText = [...document.querySelectorAll('.hero .what, .story .cap .sub, .about .txt > *, .menu, #events .txt, footer .in')].some(el => { const r = el.getBoundingClientRect(); return r.top < innerHeight - 8 && r.bottom > innerHeight - 60; });
     altEl.classList.toggle('away', overText);
     // Next Stop poster: each wavy layer drifts at its own speed while the section is on screen
     if (!still) {

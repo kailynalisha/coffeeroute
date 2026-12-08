@@ -357,3 +357,8 @@ footer svg{background:var(--cream)}
   .about .pic img{object-position:62% 40%}
   .about .txt{min-height:0;width:auto;padding-top:clamp(150px,18vh,190px)}
 }
+
+/* email: footer address, and room for two icons in the phone top menu */
+footer .mail{font-size:1.1rem}
+footer .mail a{border-bottom:1px solid currentColor;padding:.5em 0 .1em;user-select:all}
+@media (max-width:560px){ .nav .r{gap:8px} .nav .ig-top{min-width:40px;min-height:44px;justify-content:center} }
