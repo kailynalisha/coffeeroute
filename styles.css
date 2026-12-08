@@ -359,9 +359,6 @@ footer svg{background:var(--cream)}
   .about .txt{min-height:0;width:auto;padding-top:clamp(150px,18vh,190px)}
 }
 
-/* email: footer address, and room for two icons in the phone top menu */
-footer .mail{font-size:1.1rem}
-footer .mail a{border-bottom:1px solid currentColor;padding:.5em 0 .1em;user-select:all}
 @media (max-width:560px){ .nav .r{gap:8px} .nav .ig-top{min-width:40px;min-height:44px;justify-content:center} }
 
 /* Phones: Safari's floating address bar covers the bottom of the screen, and on newer iPhones the page
@@ -384,3 +381,6 @@ footer .mail a{border-bottom:1px solid currentColor;padding:.5em 0 .1em;user-sel
   .nav .ico{display:block}
   .nav .cta{white-space:nowrap}
 }
+
+/* phones: the green footer runs 110px further down so it fills the area under Safari's floating address bar */
+@media (max-width:960px) and (pointer:coarse){ footer .in{padding-bottom:calc(70px + 110px)} }
