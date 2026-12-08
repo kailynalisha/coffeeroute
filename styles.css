@@ -382,5 +382,7 @@ footer svg{background:var(--cream)}
   .nav .cta{white-space:nowrap}
 }
 
-/* phones: the green footer runs 110px further down so it fills the area under Safari's floating address bar */
-@media (max-width:960px) and (pointer:coarse){ footer .in{padding-bottom:calc(70px + 110px)} }
+/* Safari fills the strip under its address bar with the page's background color. It is beige,
+   and switches to the footer green once the footer reaches the bottom of the screen (see script). */
+html{background:var(--beige)}
+html.at-footer{background:var(--green)}

@@ -55,7 +55,7 @@
 </section>
 </main>
 
-<footer>
+<footer data-tone="light">
   <svg viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 60 C 260 0, 520 130, 820 70 S 1260 0, 1440 80 V520 H0Z" fill="#CED5A6"/>
     <path d="M0 120 C 300 60, 560 190, 900 120 S 1300 70, 1440 130 V520 H0Z" fill="#9EAC72"/>
@@ -155,6 +155,14 @@
     addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(move); } }, {passive: true});
     addEventListener('resize', move);
     move();
+  })();
+
+  // Near the bottom of the page, switch the page's background color to the footer green, so Safari
+  // paints the strip under its floating address bar green instead of beige.
+  (() => {
+    const foot = document.querySelector('footer');
+    const check = () => document.documentElement.classList.toggle('at-footer', foot.getBoundingClientRect().top < innerHeight * .5);
+    addEventListener('scroll', check, {passive: true}); addEventListener('resize', check); check();
   })();
 </script>
 </body>
