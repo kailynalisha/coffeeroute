@@ -373,3 +373,14 @@ footer .mail a{border-bottom:1px solid currentColor;padding:.5em 0 .1em;user-sel
   .hero .what{bottom:calc(6svh + 110px)}
   .ridges svg{height:calc(38% + 60px)}
 }
+
+/* phones: no room for the small logo between the menu links and the icons once you scroll, so it stays hidden there */
+@media (max-width:560px){ .nav .mark{display:none} .nav{grid-template-columns:auto 1fr} }
+
+/* tablets and small laptops: Email and Instagram become icons and the links use their short names, so the logo fits between */
+@media (max-width:1100px){
+  .nav .wide{display:none}
+  .nav .ig-top{display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:44px;padding:0}
+  .nav .ico{display:block}
+  .nav .cta{white-space:nowrap}
+}
